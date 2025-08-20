@@ -1,32 +1,32 @@
 {
   "vagas": [
     {
-      "id": "9d3f",
+      "id": "30be",
       "nome": "desenvolvedor",
-      "foto": "",
-      "descricao": "wegergberg",
-      "salario": 1231
+      "foto": "GRGrg",
+      "descricao": "fDFGSDG",
+      "salario": 1234
     },
     {
-      "id": "a4ed",
+      "id": "07ca",
+      "nome": "fWEFEwf",
+      "foto": "fdfSF",
+      "descricao": "qwQDf",
+      "salario": 1213
+    },
+    {
+      "id": "43cb",
+      "nome": "desenvolvedormmm",
+      "foto": "",
+      "descricao": "wefwf",
+      "salario": 1233
+    },
+    {
+      "id": "666b",
       "nome": "desenvolvedor",
-      "foto": "",
-      "descricao": "wegergberg",
-      "salario": 1231
-    },
-    {
-      "id": "c5e1",
-      "nome": "vendwedor",
-      "foto": "eWFwefWEFwefg",
-      "descricao": "qwdQFEWFewf",
-      "salario": 12313
-    },
-    {
-      "id": "3f70",
-      "nome": "MACACO",
-      "foto": "eWFwefWEFwefg",
-      "descricao": "qwdQFEWFewf",
-      "salario": 12313
+      "foto": "gddSGsg",
+      "descricao": "Fwf",
+      "salario": 1233
     }
   ],
   "curriculos": [
@@ -45,6 +45,14 @@
       "telefone": "(19) 99123-4567",
       "email": "carlos.oliveira@email.com",
       "descricao": "Especialista em backend e bancos de dados."
+    },
+    {
+      "id": "a2af",
+      "nome": "dabiel",
+      "idade": 45,
+      "telefone": "19993295443531",
+      "email": "danielgoesrosa07@gmail.com",
+      "descricao": "wef"
     }
   ]
 }

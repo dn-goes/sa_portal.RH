@@ -2,12 +2,15 @@ import { Component, OnInit } from '@angular/core';
 import { Vaga } from 'src/app/models/vaga.model';
 import { VagasService } from 'src/app/services/vagas.service';
 
+import { FormsModule } from '@angular/forms';
+import { CommonModule } from '@angular/common';
+
 @Component({
   selector: 'app-painel-vagas',
   templateUrl: './painel-vagas.component.html',
-  styleUrls: ['./painel-vagas.component.scss']
-
-
+  styleUrls: ['./painel-vagas.component.scss'],
+  standalone: true,
+  imports: [FormsModule, CommonModule]
 })
 export class PainelVagasComponent implements OnInit {
   // Instância para o formulário de cadastro/edição

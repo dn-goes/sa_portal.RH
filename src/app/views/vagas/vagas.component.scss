@@ -1,3 +1,55 @@
+.listar-vagas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  padding: 2rem 1rem;
+  background: linear-gradient(135deg, #e9ecef 0%, #6bb7ff 100%);
+}
+
+.card {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(58,141,222,0.12), 0 1.5px 6px rgba(0,0,0,0.08);
+  overflow: hidden;
+  width: 340px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  border: none;
+  position: relative;
+}
+.card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 8px 32px rgba(58,141,222,0.18);
+}
+.card-body {
+  padding: 2rem 1.5rem 1.5rem 1.5rem;
+  background: #f8f9fa;
+}
+.card-title {
+  color: #3a8dde;
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+.card-text {
+  color: #555;
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+.btn {
+  border-radius: 18px;
+  font-weight: 600;
+  padding: 8px 18px;
+  margin-top: 10px;
+  background: linear-gradient(90deg, #3a8dde 0%, #6bb7ff 100%);
+  color: #fff;
+  border: none;
+  box-shadow: 0 2px 8px rgba(58,141,222,0.08);
+  transition: background 0.2s;
+}
+.btn:hover {
+  background: linear-gradient(90deg, #357abd 0%, #3a8dde 100%);
+}
 .vagas-container {
   font-family: 'Poppins', sans-serif;
   max-width: 900px;

@@ -2,10 +2,15 @@ import { Component, OnInit } from '@angular/core';
 import { Curriculo } from 'src/app/models/curriculo.model';
 import { CurriculosService } from 'src/app/services/curriculos.service';
 
+import { FormsModule } from '@angular/forms';
+import { CommonModule } from '@angular/common';
+
 @Component({
   selector: 'app-painel-curriculos',
   templateUrl: './painel-curriculos.component.html',
   styleUrls: ['./painel-curriculos.component.scss'],
+  standalone: true,
+  imports: [FormsModule, CommonModule]
 })
 export class PainelCurriculosComponent implements OnInit {
 listarCurriculoPorId(c: Curriculo) {
@@ -20,6 +25,10 @@ resetarFormularioCurriculo() {
   constructor(private curriculosService: CurriculosService) {}
 
   ngOnInit(): void {
+    if (localStorage.getItem('isAdmin') !== 'true') {
+      window.location.href = '/login-admin';
+      return;
+    }
     this.listarCurriculos();
   }
 

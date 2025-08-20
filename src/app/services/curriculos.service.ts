@@ -7,7 +7,7 @@ import { Curriculo } from '../models/curriculo.model';
   providedIn: 'root',
 })
 export class CurriculosService {
-  private apiUrl = 'http://localhost:3000/curriculos'; // ajuste para seu json-server
+  private apiUrl = 'http://localhost:3005/curriculos'; // ajuste para seu json-server
 
   constructor(private http: HttpClient) {}
 

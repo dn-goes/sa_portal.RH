@@ -1,11 +1,15 @@
 import { Component, OnInit } from '@angular/core';
+import { FormsModule } from '@angular/forms';
+import { CommonModule } from '@angular/common';
 import { Vaga } from 'src/app/models/vaga.model';
 import { VagasService } from 'src/app/services/vagas.service';
 
 @Component({
   selector: 'app-vagas',
   templateUrl: './vagas.component.html',
-  styleUrls: ['./vagas.component.scss']
+  styleUrls: ['./vagas.component.scss'],
+  standalone: true,
+  imports: [FormsModule, CommonModule]
 })
 
 //controller -> view -> model

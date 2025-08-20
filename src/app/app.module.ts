@@ -16,7 +16,12 @@ import { PainelVagasComponent } from './views/painel-vagas/painel-vagas.componen
 import { PainelCurriculosComponent } from './views/painel-curriculos/painel-curriculos.component';
 
 @NgModule({
-  declarations: [
+  declarations: [],
+  imports: [
+    BrowserModule,
+    AppRoutingModule,
+    HttpClientModule,
+    FormsModule,
     AppComponent,
     HeaderComponent,
     FooterComponent,
@@ -26,13 +31,6 @@ import { PainelCurriculosComponent } from './views/painel-curriculos/painel-curr
     PainelVagasComponent,
     PainelCurriculosComponent
   ],
-  imports: [
-    BrowserModule,
-    AppRoutingModule,
-    HttpClientModule, // Correto! Necessário para o VagasService.
-    FormsModule       // Correto! Necessário para o [(ngModel)] no formulário.
-  ],
-  providers: [],
-  bootstrap: [AppComponent]
+  providers: []
 })
 export class AppModule { }
