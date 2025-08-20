@@ -1,0 +1,50 @@
+{
+  "vagas": [
+    {
+      "id": "9d3f",
+      "nome": "desenvolvedor",
+      "foto": "",
+      "descricao": "wegergberg",
+      "salario": 1231
+    },
+    {
+      "id": "a4ed",
+      "nome": "desenvolvedor",
+      "foto": "",
+      "descricao": "wegergberg",
+      "salario": 1231
+    },
+    {
+      "id": "c5e1",
+      "nome": "vendwedor",
+      "foto": "eWFwefWEFwefg",
+      "descricao": "qwdQFEWFewf",
+      "salario": 12313
+    },
+    {
+      "id": "3f70",
+      "nome": "MACACO",
+      "foto": "eWFwefWEFwefg",
+      "descricao": "qwdQFEWFewf",
+      "salario": 12313
+    }
+  ],
+  "curriculos": [
+    {
+      "id": "1",
+      "nome": "Daniel Silva",
+      "idade": 37,
+      "telefone": "(19) 99342-6057",
+      "email": "daniel.silva@email.com",
+      "descricao": "Experiência em desenvolvimento web e mobile."
+    },
+    {
+      "id": "2",
+      "nome": "Carlos Oliveira",
+      "idade": 45,
+      "telefone": "(19) 99123-4567",
+      "email": "carlos.oliveira@email.com",
+      "descricao": "Especialista em backend e bancos de dados."
+    }
+  ]
+}
